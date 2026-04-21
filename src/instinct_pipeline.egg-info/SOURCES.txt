@@ -1,0 +1,12 @@
+pyproject.toml
+src/instinct_pipeline/__init__.py
+src/instinct_pipeline/compressor.py
+src/instinct_pipeline/distiller.py
+src/instinct_pipeline/evaluator.py
+src/instinct_pipeline/extractor.py
+src/instinct_pipeline/format.py
+src/instinct_pipeline.egg-info/PKG-INFO
+src/instinct_pipeline.egg-info/SOURCES.txt
+src/instinct_pipeline.egg-info/dependency_links.txt
+src/instinct_pipeline.egg-info/top_level.txt
+tests/test_pipeline.py

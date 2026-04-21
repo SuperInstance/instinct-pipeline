@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: instinct-pipeline
+Version: 0.1.0
+Summary: Instinct compression pipeline — 70B→7B→1B knowledge extraction, distillation, and compression for Cocapn agents
+License: MIT
+Project-URL: Homepage, https://github.com/cocapn/instinct-pipeline
+Keywords: instinct,compression,distillation,cocapn,pipeline
+Requires-Python: >=3.8

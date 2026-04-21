@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "instinct-pipeline"
+version = "0.1.0"
+description = "Instinct compression pipeline — 70B→7B→1B knowledge extraction, distillation, and compression for Cocapn agents"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+keywords = ["instinct", "compression", "distillation", "cocapn", "pipeline"]
+
+[project.urls]
+Homepage = "https://github.com/cocapn/instinct-pipeline"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
