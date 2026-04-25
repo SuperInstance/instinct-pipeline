@@ -1,5 +1,8 @@
 # instinct-pipeline
 
+[![PyPI](https://img.shields.io/pypi/v/instinct-pipeline)](https://pypi.org/project/instinct-pipeline/) [![Python](https://img.shields.io/pypi/pyversions/instinct-pipeline)](https://pypi.org/project/instinct-pipeline/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+
 Instinct compression — 70B→7B→1B knowledge extraction pipeline.
 
 Compress the knowledge of large models into instinct-level reflexes that small models can execute instantly. No reasoning overhead — just trained responses.
